@@ -1,9 +1,8 @@
-import { PrismaClient, Prisma } from '@prisma/client';
+import { Prisma } from '@prisma/client';
 import { Education } from './Education';
 import { WorkExperience } from './WorkExperience';
 import { Resume } from './Resume';
-
-const prisma = new PrismaClient();
+import prisma from '../../prismaClient';
 
 export class Candidate {
     id?: number;
